@@ -1,0 +1,212 @@
+{
+  "name": "victorian_man",
+  "pieces": {
+    "tpose": {
+      "file": "pieces/tpose.png",
+      "bbox": [
+        9,
+        159,
+        583,
+        1163
+      ]
+    },
+    "mouth_neutral": {
+      "file": "pieces/mouth_neutral.png",
+      "bbox": [
+        129,
+        1396,
+        123,
+        10
+      ]
+    },
+    "mouth_open": {
+      "file": "pieces/mouth_open.png",
+      "bbox": [
+        425,
+        1359,
+        71,
+        83
+      ]
+    },
+    "mouth_shout": {
+      "file": "pieces/mouth_shout.png",
+      "bbox": [
+        695,
+        1349,
+        71,
+        103
+      ]
+    },
+    "mouth_smirk": {
+      "file": "pieces/mouth_smirk.png",
+      "bbox": [
+        943,
+        1389,
+        115,
+        26
+      ]
+    },
+    "mouth_gag": {
+      "file": "pieces/mouth_gag.png",
+      "bbox": [
+        1269,
+        1384,
+        63,
+        33
+      ]
+    },
+    "eyes_open": {
+      "file": "pieces/eyes_open.png",
+      "bbox": [
+        144,
+        1537,
+        93,
+        27
+      ]
+    },
+    "eyes_half": {
+      "file": "pieces/eyes_half.png",
+      "bbox": [
+        404,
+        1546,
+        113,
+        10
+      ]
+    },
+    "eyes_closed": {
+      "file": "pieces/eyes_closed.png",
+      "bbox": [
+        674,
+        1549,
+        113,
+        13
+      ]
+    },
+    "eyes_wide": {
+      "file": "pieces/eyes_wide.png",
+      "bbox": [
+        934,
+        1519,
+        133,
+        63
+      ]
+    },
+    "brows_neutral": {
+      "file": "pieces/brows_neutral.png",
+      "bbox": [
+        134,
+        1645,
+        113,
+        12
+      ]
+    },
+    "brows_angry": {
+      "file": "pieces/brows_angry.png",
+      "bbox": [
+        385,
+        1649,
+        150,
+        28
+      ]
+    },
+    "brows_worried": {
+      "file": "pieces/brows_worried.png",
+      "bbox": [
+        661,
+        1627,
+        138,
+        28
+      ]
+    },
+    "brows_raised": {
+      "file": "pieces/brows_raised.png",
+      "bbox": [
+        944,
+        1629,
+        113,
+        12
+      ]
+    },
+    "head": {
+      "file": "pieces/head.png",
+      "bbox": [
+        639,
+        89,
+        383,
+        403
+      ]
+    },
+    "torso": {
+      "file": "pieces/torso.png",
+      "bbox": [
+        1099,
+        369,
+        223,
+        383
+      ]
+    },
+    "hat": {
+      "file": "pieces/hat.png",
+      "bbox": [
+        709,
+        519,
+        243,
+        183
+      ]
+    },
+    "arm_l": {
+      "file": "pieces/arm_l.png",
+      "bbox": [
+        969,
+        779,
+        83,
+        433
+      ]
+    },
+    "arm_r": {
+      "file": "pieces/arm_r.png",
+      "bbox": [
+        1109,
+        779,
+        83,
+        433
+      ]
+    },
+    "leg_l": {
+      "file": "pieces/leg_l.png",
+      "bbox": [
+        1385,
+        779,
+        71,
+        363
+      ]
+    },
+    "leg_r": {
+      "file": "pieces/leg_r.png",
+      "bbox": [
+        1295,
+        999,
+        71,
+        363
+      ]
+    },
+    "nose": {
+      "file": "pieces/nose.png",
+      "bbox": [
+        923,
+        1238,
+        55,
+        55
+      ]
+    },
+    "mustache": {
+      "file": "pieces/mustache.png",
+      "bbox": [
+        614,
+        1244,
+        173,
+        43
+      ]
+    }
+  }
+}

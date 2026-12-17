@@ -1,0 +1,374 @@
+{
+  "name": "victorian_man",
+  "height": 1163,
+  "parts": [
+    {
+      "name": "tpose",
+      "file": "pieces/tpose.png",
+      "w": 583,
+      "h": 1163,
+      "pivot": [
+        291.5,
+        1162
+      ],
+      "placement": [
+        0,
+        -581.5
+      ],
+      "group": null,
+      "z": 0
+    },
+    {
+      "name": "leg_l",
+      "file": "pieces/leg_l.png",
+      "w": 71,
+      "h": 363,
+      "pivot": [
+        35.5,
+        0
+      ],
+      "placement": [
+        -58.150000000000006,
+        -383.79
+      ],
+      "group": null,
+      "z": 1
+    },
+    {
+      "name": "leg_r",
+      "file": "pieces/leg_r.png",
+      "w": 71,
+      "h": 363,
+      "pivot": [
+        35.5,
+        0
+      ],
+      "placement": [
+        58.150000000000006,
+        -383.79
+      ],
+      "group": null,
+      "z": 1
+    },
+    {
+      "name": "torso",
+      "file": "pieces/torso.png",
+      "w": 223,
+      "h": 383,
+      "pivot": [
+        111.5,
+        0
+      ],
+      "placement": [
+        0,
+        -639.6500000000001
+      ],
+      "group": null,
+      "z": 2
+    },
+    {
+      "name": "arm_l",
+      "file": "pieces/arm_l.png",
+      "w": 83,
+      "h": 433,
+      "pivot": [
+        41.5,
+        0
+      ],
+      "placement": [
+        -116.30000000000001,
+        -633.835
+      ],
+      "group": null,
+      "z": 3
+    },
+    {
+      "name": "arm_r",
+      "file": "pieces/arm_r.png",
+      "w": 83,
+      "h": 433,
+      "pivot": [
+        41.5,
+        0
+      ],
+      "placement": [
+        116.30000000000001,
+        -633.835
+      ],
+      "group": null,
+      "z": 3
+    },
+    {
+      "name": "head",
+      "file": "pieces/head.png",
+      "w": 383,
+      "h": 403,
+      "pivot": [
+        191.5,
+        402
+      ],
+      "placement": [
+        0,
+        -604.76
+      ],
+      "group": null,
+      "z": 4
+    },
+    {
+      "name": "hat",
+      "file": "pieces/hat.png",
+      "w": 243,
+      "h": 183,
+      "pivot": [
+        121.5,
+        182
+      ],
+      "placement": [
+        0,
+        -976.92
+      ],
+      "group": null,
+      "z": 5
+    },
+    {
+      "name": "nose",
+      "file": "pieces/nose.png",
+      "w": 55,
+      "h": 55,
+      "pivot": [
+        27.5,
+        27.5
+      ],
+      "placement": [
+        0,
+        -732.69
+      ],
+      "group": null,
+      "z": 6
+    },
+    {
+      "name": "mustache",
+      "file": "pieces/mustache.png",
+      "w": 173,
+      "h": 43,
+      "pivot": [
+        86.5,
+        21.5
+      ],
+      "placement": [
+        0,
+        -680.3549999999999
+      ],
+      "group": null,
+      "z": 6
+    },
+    {
+      "name": "mouth_neutral",
+      "file": "pieces/mouth_neutral.png",
+      "w": 123,
+      "h": 10,
+      "pivot": [
+        61.5,
+        5.0
+      ],
+      "placement": [
+        0,
+        -639.6500000000001
+      ],
+      "group": "mouth",
+      "z": 7
+    },
+    {
+      "name": "mouth_open",
+      "file": "pieces/mouth_open.png",
+      "w": 71,
+      "h": 83,
+      "pivot": [
+        35.5,
+        41.5
+      ],
+      "placement": [
+        0,
+        -639.6500000000001
+      ],
+      "group": "mouth",
+      "z": 7
+    },
+    {
+      "name": "mouth_shout",
+      "file": "pieces/mouth_shout.png",
+      "w": 71,
+      "h": 103,
+      "pivot": [
+        35.5,
+        51.5
+      ],
+      "placement": [
+        0,
+        -639.6500000000001
+      ],
+      "group": "mouth",
+      "z": 7
+    },
+    {
+      "name": "mouth_smirk",
+      "file": "pieces/mouth_smirk.png",
+      "w": 115,
+      "h": 26,
+      "pivot": [
+        57.5,
+        13.0
+      ],
+      "placement": [
+        0,
+        -639.6500000000001
+      ],
+      "group": "mouth",
+      "z": 7
+    },
+    {
+      "name": "mouth_gag",
+      "file": "pieces/mouth_gag.png",
+      "w": 63,
+      "h": 33,
+      "pivot": [
+        31.5,
+        16.5
+      ],
+      "placement": [
+        0,
+        -639.6500000000001
+      ],
+      "group": "mouth",
+      "z": 7
+    },
+    {
+      "name": "eyes_open",
+      "file": "pieces/eyes_open.png",
+      "w": 93,
+      "h": 27,
+      "pivot": [
+        46.5,
+        13.5
+      ],
+      "placement": [
+        0,
+        -790.84
+      ],
+      "group": "eyes",
+      "z": 7
+    },
+    {
+      "name": "eyes_half",
+      "file": "pieces/eyes_half.png",
+      "w": 113,
+      "h": 10,
+      "pivot": [
+        56.5,
+        5.0
+      ],
+      "placement": [
+        0,
+        -790.84
+      ],
+      "group": "eyes",
+      "z": 7
+    },
+    {
+      "name": "eyes_closed",
+      "file": "pieces/eyes_closed.png",
+      "w": 113,
+      "h": 13,
+      "pivot": [
+        56.5,
+        6.5
+      ],
+      "placement": [
+        0,
+        -790.84
+      ],
+      "group": "eyes",
+      "z": 7
+    },
+    {
+      "name": "eyes_wide",
+      "file": "pieces/eyes_wide.png",
+      "w": 133,
+      "h": 63,
+      "pivot": [
+        66.5,
+        31.5
+      ],
+      "placement": [
+        0,
+        -790.84
+      ],
+      "group": "eyes",
+      "z": 7
+    },
+    {
+      "name": "brows_neutral",
+      "file": "pieces/brows_neutral.png",
+      "w": 113,
+      "h": 12,
+      "pivot": [
+        56.5,
+        6.0
+      ],
+      "placement": [
+        0,
+        -848.99
+      ],
+      "group": "brows",
+      "z": 7
+    },
+    {
+      "name": "brows_angry",
+      "file": "pieces/brows_angry.png",
+      "w": 150,
+      "h": 28,
+      "pivot": [
+        75.0,
+        14.0
+      ],
+      "placement": [
+        0,
+        -848.99
+      ],
+      "group": "brows",
+      "z": 7
+    },
+    {
+      "name": "brows_worried",
+      "file": "pieces/brows_worried.png",
+      "w": 138,
+      "h": 28,
+      "pivot": [
+        69.0,
+        14.0
+      ],
+      "placement": [
+        0,
+        -848.99
+      ],
+      "group": "brows",
+      "z": 7
+    },
+    {
+      "name": "brows_raised",
+      "file": "pieces/brows_raised.png",
+      "w": 113,
+      "h": 12,
+      "pivot": [
+        56.5,
+        6.0
+      ],
+      "placement": [
+        0,
+        -848.99
+      ],
+      "group": "brows",
+      "z": 7
+    }
+  ]
+}
