@@ -76,7 +76,12 @@ hand them a bare list of commands.
 17. **Real recordings only** (Freesound CC0/CC BY, credited), one quiet hit per visible action; foley -36..-40 LUFS, impacts -30..-34; ONE music bed at ~-31 LUFS with 1.5 s fade-in / 2.5 s fade-out; VO -14 LUFS; `amix normalize=0` + limiter. `assemble.py --audio vo.wav=vo music.mp3=music` applies this. Never synthesize SFX, never stack tracks.
 
 **Story**
-18. Funny true story, unmade anywhere online; hook in the first 3 s (~12 words); ~55-66 s at ~3.7 w/s; "You see," turn; payoff on the last word; no CTA. The user approves the script, then the voice take, before anything is built on either.
+18. Funny true story, unmade anywhere online; hook in the first 3 s (~12 words); 45-66 s; "You see," turn; payoff on the last word; no CTA. The user approves the script, then the voice take, before anything is built on either.
+19. **Characters come from the rig pipeline, never from code-drawn vector art.** Every character in a short MUST be a `slice_sheet.py` rig built from a generated character sheet (Phase A). Drawing characters as clean procedural vector shapes (circles, rounded rectangles, flat fills) produces a flat-illustration look, not this skill's look - treat it as a failed build even if the gates pass. If a rig does not exist for a character yet, generate the sheet, key and slice it FIRST, then animate.
+20. **The world is layered 2.5D images, never a flat vector background.** Sky/back/mid/ground planes with parallax depths (`scene.json`), keyed skies, gradient card shading on every character, soft shadow blobs, one light pool per practical. A solid-colour wall behind a character with no layers, no shadow and no grade is not this style; zoomed-out stills must show visible depth separation between at least 3 planes.
+
+**Pace**
+21. **A viewer must be able to read every frame.** Hard ceilings, checked at the beat sheet and re-checked at the gates: VO at most ~3.0 words/s (prefer 2.8); every scene at least 3.0 s long (median 4 s or more); at most one cut per VO sentence; for a 45-60 s film that means ~10-14 scenes total. Scenes are held alive by CAMERA MOVES and acting (rule 12-13), not by cutting. If the approved script forces faster pacing than these ceilings, CUT WORDS until it does not - never shrink holds below 3 s and never add cuts. Reject any beat sheet whose cut map violates this before rendering a frame.
 
 ## 3. Pipeline
 
@@ -120,7 +125,9 @@ yourself before sending. Re-render only what changes into a NEW `_vN` folder.
 ratio > 0.6; camera median fw/s printed (0.02-0.3 normal, ~0.065 target).
 FAIL = fix, re-render to a new folder, re-run. Then eyeball: contact sheet
 every 2nd frame, every frame around gags, shadow direction consistent, nothing
-intersecting, faces read.
+intersecting, faces read. Also check the pace ceilings (rule 21) against the
+final cut map: shortest scene >= 3.0 s, median >= 4 s, VO <= 3.0 w/s - a film
+that fails these fails even if every other gate passes.
 
 ### Phase F - Notes loop
 Each user note = smallest edit on the last version they saw, new `_vN`, gates
@@ -138,6 +145,12 @@ other on-screen text. Final = every shot approved, then assemble the master
 Pieces touching in the sheet (slicer merges them) - space everything apart ·
 blank head forgotten (face baked in = double face at runtime) · placements
 never checked against `preview_assembled.png` (eyes on the chin) · flat sky ·
+characters drawn as clean vector shapes in code instead of sliced sheet rigs
+(the flat-illustration look; also skips gradient shading and rig faces) ·
+solid-colour backgrounds with no depth planes (no parallax, no depth) ·
+cutting every 1-2 s because the script is too dense (viewer cannot read a
+frame; fix = cut words, not holds) · VO faster than ~3 w/s (slow the TTS rate
+or cut words) ·
 black gaps under ground layers after a camera move (layers must overlap
 generously in y) · vignette crushing the frame (strength > 0.3) · camera
 lateral moves measured in tens of metres (x is METRES; a push is z + lens) ·
